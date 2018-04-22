@@ -1,4 +1,3 @@
-# Planejamento e Retrospectiva das sprints
 ## Sprint 01
 
 #### Objetivo:
