@@ -7,24 +7,38 @@ Este documento busca encontrar e explicitar para todas as partes envolvidas dura
 Tem por objetivo definir e levantar partes dos requisitos e o escopo inicial do projeto, selecionando pontos principais que deverão ser abordados durante as fases iniciais do desenvolvimento. Buscará a definição das necessidades dos usuários, do projeto e da equipe, especificando temas estratégicos e pontuando, onde necessário, as restrições e dificuldades. 
 
 ### 1.2	Escopo
-Estão associados a este documento, primeiramente, o sistema de cursos online de nome **PED**, assim como todo suporte subjacente para os usuários do mesmo, demais funcionalidades do sistema. Abrange também o processo de negócio da disponibilização de cursos online e demais processos envolvidos e inerentes a uma plataforma de ensino a distância.
+Estão associados a este documento, primeiramente, o sistema de cursos online de nome **PED**, assim como todo suporte subjacente para os usuários do mesmo e as demais funcionalidades do sistema. Abrange também o processo de negócio da disponibilização de cursos online e demais processos envolvidos e inerentes a uma plataforma de ensino a distância.
 
 ### 1.3	Definições, acrônimos e abreviações
 - **Siglas**
   - EAD - Ensino a Distância
   - DS - Desenvolvimento de Software
+  - PED - Plataforma de ensino a distância
 
 ### 1.4	Referências
-Para a elaboração do documento supracitado foi levado em consideração o acervo descrito sobre o tema pela empresa *IBM*, na subdivisão da *IBM Knowledge Center*, que apresenta de forma simples, estruturada, os passos, tópicos e temas a serem seguidos na elaboração do mesmo, assim como guia para equipes que não tenham contato com este artefato. O material pode ser acessado via navegador web no seguinte link:
+Para a elaboração do documento supracitado foi levado em consideração o acervo descrito sobre o tema pela empresa *IBM*, na subdivisão da *IBM Knowledge Center*, que apresenta de forma simples e estruturada os passos, tópicos e temas a serem seguidos na elaboração do mesmo, assim como guia para equipes que não tenham contato com este artefato. O material pode ser acessado via navegador web no seguinte link:
 
 [IBM - Documento de Visão](https://www.ibm.com/support/knowledgecenter/pt-br/SSYMRC_4.0.6/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html).
 
 ### 1.5	Visão geral
-Almejando a representação de forma simples o documento será descrito em estrutura de tópicos, subdividos em 10 categorias que vão de posicionamento do software e contexto inserido, até requisitos de produto e documentação, quaisquer demais informações relacionadas com o mesmo, estas estarão inseridade em n apêndices ao final do documento (caso julgado necessário).
+Almejando a representação de forma simples o documento será descrito em estrutura de tópicos, subdividos em 10 categorias que vão de posicionamento do software e contexto inserido até requisitos de produto e documentação, quaisquer demais informações relacionadas estarão inseridade em n apêndices ao final do documento (caso julgado necessário).
 
 # 2. Posicionando
+
 ### 2.1 Oportunidade de Negócios
+A **PED** busca propocionar conteúdos para alunos, contribuindo para o aprendizado de pessoas interessadas nas diversas áreas do conhecimento. Além de fornecer uma plataforma para disponibilização de cursos para profissionais que lecionam nas mesmas áreas. Com isso teremos um ambiente unificado onde os usuários poderão exercitar a troca de conhecimento.
+
+
 ### 2.2 Instrução do Problema
+
+
+|||
+| ------------- |:-------------:|
+| O problema é | Pessoas interessadas em aprender, porém, com pouco tempo para fazer cursos presenciais.|
+| Quem afeta | Trabalhadores e estudantes que desejam se especializar em suas áreas ou aprender mais sobre outras áreas. |
+| Isso causa | A falta de oportunidade de pessoas se especializarem em algum assunto.|
+| Uma solução seria | Uma plataforma com aulas disponíveis a qualquer hora que gera a possibilidade de aprender remotamente e apenas quando for possível.|
+
 ### 2.3 Instrução de Posição do Produto
 
 # 3. Descrições da Parte Interessada e do Usuário
