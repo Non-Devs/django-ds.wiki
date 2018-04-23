@@ -7,7 +7,7 @@ Este documento busca encontrar e explicitar para todas as partes envolvidas dura
 Tem por objetivo definir e levantar partes dos requisitos e o escopo inicial do projeto, selecionando pontos principais que deverão ser abordados durante as fases iniciais do desenvolvimento. Buscará a definição das necessidades dos usuários, do projeto e da equipe, especificando temas estratégicos e pontuando, onde necessário, as restrições e dificuldades. 
 
 ### 1.2	Escopo
-Estão associados a este documento, primeiramente, o sistema de cursos online de nome **X**, assim como todo suporte subjacente para os usuários do mesmo, demais funcionalidades do sistema. Abrange também o processo de negócio da disponibilização de cursos online e demais processos envolvidos e inerentes a uma plataforma de ensino a distância.
+Estão associados a este documento, primeiramente, o sistema de cursos online de nome **PED**, assim como todo suporte subjacente para os usuários do mesmo, demais funcionalidades do sistema. Abrange também o processo de negócio da disponibilização de cursos online e demais processos envolvidos e inerentes a uma plataforma de ensino a distância.
 
 ### 1.3	Definições, acrônimos e abreviações
 - **Siglas**
