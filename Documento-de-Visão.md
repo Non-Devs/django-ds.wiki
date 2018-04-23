@@ -1,0 +1,61 @@
+# 1. Introdução
+O presente documento tem por finalidade descrever, em partes, o desenvolvimento do projeto e apresentar a visão deste de forma a obter um entendimento comum, além de expor toda tecnologia e estudo aplicado para construção do sistema de cursos online que será entregue pela organização *Non-Devs*. Será explicitado os aspectos deste processo, seus pontos vitais e as técnicas utilizadas durante a execução, para então, na melhor forma, ir de encontro a uma visão bem definida do produto de software a ser construído, de forma simples.
+
+### 1.1	Propósito
+Este documento busca encontrar e explicitar para todas as partes envolvidas durante o desenvolvimento do sistema supracitado uma visão de comum acordo, apresentando então ambas partes, além do sistema e todas as demais informações relacionadas ou correlacionadas que venham a fazer parte de quaisquer dos processos envolvidos.
+
+Tem por objetivo definir e levantar partes dos requisitos e o escopo inicial do projeto, selecionando pontos principais que deverão ser abordados durante as fases iniciais do desenvolvimento. Buscará a definição das necessidades dos usuários, do projeto e da equipe, especificando temas estratégicos e pontuando, onde necessário, as restrições e dificuldades. 
+
+### 1.2	Escopo
+Estão associados a este documento, primeiramente, o sistema de cursos online de nome **X**, assim como todo suporte subjacente para os usuários do mesmo, demais funcionalidades do sistema. Abrange também o processo de negócio da disponibilização de cursos online e demais processos envolvidos e inerentes a uma plataforma de ensino a distância.
+
+### 1.3	Definições, acrônimos e abreviações
+- **Siglas**
+  - EAD - Ensino a Distância
+  - DS - Desenvolvimento de Software
+
+### 1.4	Referências
+Para a elaboração do documento supracitado foi levado em consideração o acervo descrito sobre o tema pela empresa *IBM*, na subdivisão da *IBM Knowledge Center*, que apresenta de forma simples, estruturada, os passos, tópicos e temas a serem seguidos na elaboração do mesmo, assim como guia para equipes que não tenham contato com este artefato. O material pode ser acessado via navegador web no seguinte link:
+
+[IBM - Documento de Visão](https://www.ibm.com/support/knowledgecenter/pt-br/SSYMRC_4.0.6/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html).
+
+### 1.5	Visão geral
+Almejando a representação de forma simples o documento será descrito em estrutura de tópicos, subdividos em 10 categorias que vão de posicionamento do software e contexto inserido, até requisitos de produto e documentação, quaisquer demais informações relacionadas com o mesmo, estas estarão inseridade em n apêndices ao final do documento (caso julgado necessário).
+
+# 2. Posicionando
+### 2.1 Oportunidade de Negócios
+### 2.2 Instrução do Problema
+### 2.3 Instrução de Posição do Produto
+
+# 3. Descrições da Parte Interessada e do Usuário
+### 3.1	Demográficos de Mercado
+### 3.2	Resumo da Parte Interessada
+### 3.3	Resumo do Usuário
+### 3.4	Ambiente do Usuário
+### 3.5	Perfis das Partes Interessadas
+### 3.6	Perfis do Usuário
+### 3.7	Principais Necessidades da Parte Interessada ou do Usuário
+### 3.8	Alternativas e Concorrência
+
+# 4. Visão Geral do Produto
+### 4.1	Perspectiva do Produto
+### 4.2	Resumo das Capacidades
+### 4.3	Suposições e Dependências
+### 4.4	Custo e Precificação
+### 4.5	Licenciamento e Instalação
+
+# 5. Recursos do Produto
+### 5.1 Recurso N
+
+# 6. Restrições
+
+# 7. Faixas de Qualidade
+
+# 8. Precedência e Prioridade
+
+# 9. Outros Requisitos do Produto
+### 9.1	Requisitos do Sistema
+### 9.2	Requisitos de Desempenho
+### 9.3	Requisitos Ambientais
+
+# 10. Requisitos de Documentação
