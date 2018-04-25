@@ -41,9 +41,23 @@ A **PED** busca propocionar conteúdos para alunos, contribuindo para o aprendiz
 
 ### 2.3 Instrução de Posição do Produto
 
+|||
+| ------------- |:-------------:|
+| col 3 is      | right-aligned |
+| col 2 is      | centered      |
+| zebra stripes | are neat      |
+
 # 3. Descrições da Parte Interessada e do Usuário
+
 ### 3.1	Demográficos de Mercado
 ### 3.2	Resumo da Parte Interessada
+
+| Nome        | Descrição    | Responsabilidade |
+| ------------- |:-------------:| -----:|
+| Equipe     | Graduandos de Engenharia pela Universidade de Brasília e professores  | Desenvolver e manter o software, preparar aulas e tirar dúvidas dos usuários|
+| Clientes      |Estudantes e trabalhadores| Utilizar o software para aprender novos conteúdos e tirar dúvidas|
+
+
 ### 3.3	Resumo do Usuário
 ### 3.4	Ambiente do Usuário
 ### 3.5	Perfis das Partes Interessadas
