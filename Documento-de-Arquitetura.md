@@ -2,6 +2,7 @@
 |Data|Versão|Descrição|Autor|
 |---|---|---|---|
 |22/04/2018|0.0.1|Estrutura Inicial do Documento|João Pedro Sconetto|
+|24/04/2018|0.0.2|Adição da Visão Lógica|João Pedro Sconetto|
 
 # 1. Introdução
 ## 1.1 Finalidade
@@ -50,8 +51,57 @@ Agrega toda a parte visual que estará visível para os usuários. Inclui os có
 |Segurança|O sistema terá informações dos usuários e dos instrutores, a aplicação deve ser capaz de tratar esses dados, será decidido quais dados dos usuários serão sensíveis e ficarão ocultos, e quais estarão aberto para a comunidade que fará uso da aplicação|
 |Internacionalização (i18n)|A aplicação terá suporte ao idioma: Português do Brasil (sendo esta a linguagem padrão), mas será estudada a possibilidade da adição do idioma Inglês (_en-us_).|
 
-# 4. Visão de Implementação
-## 4.1 _Class-Based Views_
+# 4:	Visão Lógica
+
+## 4.1	Visão Geral: Pacotes e Camadas
+
+O framework Django organiza os projetos em apps, que são pastas que contêm uma funcionalidade independente do restante da aplicação. Além disso, existem arquivos de configuração e arquivos estáticos globais. A figura a seguir mostra a organização de pastas de um app.
+
+* **apps**: cada app tem uma pasta com as suas models, views, formulários, testes, templates e arquivos estáticos. Além disso, também há um arquivo URLs que será incluso no URLs global.
+
+    - **migrations** : pasta com as migrações para o banco de dados.
+
+    - **static** : pasta com arquivos CSS, JavaScript e imagens.
+
+    - **tests** : arquivos de testes refente ao app.
+
+    - **templates** : arquivos html do app.
+
+    - **locale** : traduções referentes ao app.
+
+    - **models** : arquivos de models do app.
+
+    - **views** : arquivos de views do app.
+
+    - **forms** : arquivos de formulários do app.
+
+    - **admin** : arquivo de conexão do app com o admin.
+
+    - **urls.py** : arquivo que mapeia as as views com templates de cada app
+
+    - **\__init\__** : arquivo que transforma o app em um pacote python.
+
+    - **apps** : mapeia a pasta que o contém como um app.
+
+    - **utils** : arquivos de validação dos apps.
+
+
+* **config** : pasta com as configurações do projeto Django.
+
+    - **urls.py** : inclui todos os URLs.py dos apps.
+
+    - **\__init\__** : arquivo que transforma as configurações em um pacote python.
+
+    - **settings** : arquivos com as configurações básicas da aplicação.
+
+    - **wsgi** : especificação para uma interface simples e universal entre servidores web e aplicações web.
+
+- **manage.py** : arquivo criado automaticamente pelo Django para gerênciamento de comandos.
+
+- **requirements** : organiza todos os pacotes/componentes que a aplicação utiliza em arquivos.
+
+# 5. Visão de Implementação
+## 5.1 _Class-Based Views_
 Proporcionam um método alternativo para implementar views como objetos ao invés de funções. As Class-Based Views (CBV) são classes que implementam métodos e atributos que são comumente utilizados na programação das views. Dessa maneira, o programador pode utilizar métodos já implementados ou sobrescrevê-los e implementá-los da sua maneira. Para atender os mais variados casos de uso das views, as CBV oferecem diversos temas para implementação.
 
 Podemos então agregar as funções básicas das views dentro de classes, como métodos. Os recursos das Class Based Views estão em algumas classes “pré-prontas”, as quais outras classes podem herdar. A partir daí as alterações que precisam ser feitas são mínimas!
