@@ -17,7 +17,8 @@
 
 |Pontos Positivos|Pontos Negativos|Melhorias|
 |----------------|----------------|---------|
-||||
+|Alguns membros da equipe de desenvolvimento já mexeu com a tecnologia|Excesso de provas e trabalhos||
+|Membros mais avançados no curso|||
 
 #### Dividas técnicas:
 
