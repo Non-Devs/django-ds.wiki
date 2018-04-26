@@ -13,6 +13,14 @@
   - **Data de Fim**: 02/05/2018
   - **Tamanho**: 14 dias
 
+#### Pontuação da sprint:
+
+* **Pontos de dívida técnica**: 0 pontos
+* **Pontos adicionados**: 0 pontos
+* **Pontos planejados**: 19 pontos 
+* **Pontuação total**: 19 pontos
+* **Pontos concluidos**: 19 pontos
+
 #### Restrospectiva:
 
 |Pontos Positivos|Pontos Negativos|Melhorias|
