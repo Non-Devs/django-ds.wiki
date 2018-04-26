@@ -1,3 +1,11 @@
+## Histórico de Revisão
+
+|Data|Versão|Descrição|Autores|
+|---|---|---|---|
+|22/04/2018|0.0.1|Abertura do documento e adição da estrutura inicial|João Pedro Sconetto|
+|23/04/2018|0.0.2|Adição do tópico introdutório|João Pedro Sconetto|
+|24/04/2018|0.0.3|Inicio do posicionamento e descrição de partes|Júlia Pessoa|
+
 # 1. Introdução
 O presente documento tem por finalidade descrever, em partes, o desenvolvimento do projeto e apresentar a visão deste de forma a obter um entendimento comum, além de expor toda tecnologia e estudo aplicado para construção do sistema de cursos online que será entregue pela organização *Non-Devs*. Será explicitado os aspectos deste processo, seus pontos vitais e as técnicas utilizadas durante a execução, para então, na melhor forma, ir de encontro a uma visão bem definida do produto de software a ser construído, de forma simples.
 
