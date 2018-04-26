@@ -88,7 +88,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |announcement|[Announcement](#announcement)|obrigatório|Anúncio na qual o comentário foi inserido|
-|user|[User](#user)|obrigatório|Usuário que fez o comentário|
+|user|[User](#accounts)|obrigatório|Usuário que fez o comentário|
 |comment|Text|obrigatório|Comentário do usuário no anúncio|
 |created_at|DateTime|automatico|Data de criação do comentário|
 |updated_at|DateTime|automatico|Data de atualização do comentário|
@@ -113,7 +113,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |--------|----|--------------|---------|
 |topic|[Topic](#topic)|obrigatório|Respostas ao tópico criado no fórum|
 |body|Text|obrigatório|Mensagem de resposta ao tópico criado|
-|author|[User](#user)|obrigatório|Autor da resposta|
+|author|[User](#accounts)|obrigatório|Autor da resposta|
 |correct|Boolean|valor padrão falso|Verificar se a resposta do autor é a correta ao tópico proposto|
 |created_at|DateTime|automatico|Data de criação da resposta|
 |updated_at|DateTime|automatico|Data de atualização da resposta|
