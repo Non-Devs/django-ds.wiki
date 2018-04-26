@@ -50,7 +50,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |created_at|DateTime|automatico|Data de criação da inscrição|
 |updated_at|DateTime|automatico|Data de atualização da inscrição|
 
-#### <a name="lesson">LESSON</a>
+#### <a name="lesson">Lesson</a>
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
@@ -93,6 +93,31 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |created_at|DateTime|automatico|Data de criação do comentário|
 |updated_at|DateTime|automatico|Data de atualização do comentário|
 
+#### <a name="topic">Topic</a>
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|title|String|obrigatório|Título do tópico do fórum|
+|body|Text|obrigatório|conteúdo do tópico|
+|slug|String|obrigatório|Identificador do tópico na URL|
+|author|[User](#accounts)|obrigatório|Autor do tópico|
+|views|Inteiro|valor padrão 0|Visualizações do tópico|
+|answers|Inteiro|valor padrão 0|Quantidade de respostas do tópico|
+|tags|TaggableManager|opcional|Tags do tópico|
+|created_at|DateTime|automatico|Data de criação do tópico|
+|updated_at|DateTime|automatico|Data de atualização do tópico|
+
+#### <a name="reply">Reply</a>
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|topic|[Topic](#topic)|obrigatório|Respostas ao tópico criado no fórum|
+|body|Text|obrigatório|Mensagem de resposta ao tópico criado|
+|author|[User](#user)|obrigatório|Autor da resposta|
+|correct|Boolean|valor padrão falso|Verificar se a resposta do autor é a correta ao tópico proposto|
+|created_at|DateTime|automatico|Data de criação da resposta|
+|updated_at|DateTime|automatico|Data de atualização da resposta|
+
 ### Relacionamentos entre classes
 
 ACCOUNTS tem PASSWORDRESET:
@@ -128,4 +153,19 @@ COURSE tem ANNOUNCEMENT:
 ANNOUNCEMENT tem COMMENT:
 
 - Um anúncio pode ter várias comentários, porém um comentário só pertence a um único anúncio.
+- **Cardinalidade**: 1xN
+
+ACCOUNTS tem TOPIC:
+
+- Um usuário pode ter várias tópicos no fórum de duvidas, porém um topico só pertence a um único usuário.
+- **Cardinalidade**: 1xN
+
+ACCOUNTS disponibiliza REPLY:
+
+- Um usuário pode disponibilizar várias respostas no fórum de duvidas, porém uma resposta só pertence a um único usuário.
+- **Cardinalidade**: 1xN
+
+TOPIC tem REPLY:
+
+- Um topico pode ter várias respostas, porém uma resposta só pertence a um único tópico do fórum.
 - **Cardinalidade**: 1xN
