@@ -2,6 +2,7 @@
 
 #### Objetivo:
 
+  - Estudar tecnologia
   - Bootstrap do projeto
   - Modelo entidade relacionamento
   - Diagrama de classe
