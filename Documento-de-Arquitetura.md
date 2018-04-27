@@ -106,6 +106,14 @@ Proporcionam um método alternativo para implementar views como objetos ao invé
 
 Podemos então agregar as funções básicas das views dentro de classes, como métodos. Os recursos das Class Based Views estão em algumas classes “pré-prontas”, as quais outras classes podem herdar. A partir daí as alterações que precisam ser feitas são mínimas!
 
+## 5.2 Diagrama de Classe
+O Diagrama de Classe da ferramenta PED está disponível na Wiki do projeto que pode ser acessada por esse link:
+https://github.com/Non-Devs/django-ds/wiki/Diagrama-de-classe
+
+## 5.3 MER (Modelo Entidade-Relacionamento)
+O MER da ferramenta PED está disponível na Wiki do projeto que pode ser acessada por esse link:
+https://github.com/Non-Devs/django-ds/wiki/MER
+
 # Referências Bibliográficas
 
 [1] HOLOVATY, Adrian; MOSS, Jacob K. Django: The Definitive Guide to Django: Web Development Done Right. Disponível em: <http://gsl.mit.edu/media/programs/south-africa-summer-2015/materials/djangobook.pdf>. Acesso em: 22 abr. 2018.
