@@ -44,17 +44,17 @@ A **PED** busca propocionar conteúdos para alunos, contribuindo para o aprendiz
 | ------------- |:-------------:|
 | **O problema é** | Pessoas interessadas em aprender, porém, com pouco tempo para fazer cursos presenciais.|
 | **Quem afeta** | Trabalhadores e estudantes que desejam se especializar em suas áreas ou aprender mais sobre outras áreas. |
-| **Isso causa **| A falta de oportunidade de pessoas se especializarem em algum assunto.|
+| **Isso causa**| A falta de oportunidade de pessoas se especializarem em algum assunto.|
 | **Uma solução seria** | Uma plataforma com aulas disponíveis a qualquer hora que gera a possibilidade de aprender remotamente e apenas quando for possível.|
 
 ### 2.3 Instrução de Posição do Produto
 
 |||
 | ------------- |:-------------:|
-| **Para   ** | Estudantes, trabalhadores e interessados em aprender mais |
-| **Que  **   | necessitam de uma plataforma de aprendizado de maneira flexível aos seus horários e locais |
-| **O **| PED     |
-|** É uma     **| Aplicação que oferece aulas em vídeos sobre assuntos diversos e fórum de dúvidas para um melhor aprendizado.|
+| **Para** | Estudantes, trabalhadores e interessados em aprender mais |
+| **Que**   | necessitam de uma plataforma de aprendizado de maneira flexível aos seus horários e locais |
+| **O**| PED     |
+|**É uma**| Aplicação que oferece aulas em vídeos sobre assuntos diversos e fórum de dúvidas para um melhor aprendizado.|
 | **Diferente de**     | Outras aplicações de cursos online que não possuem fórum de debate de dúvidas.|
 
 # 3. Descrições da Parte Interessada e do Usuário
@@ -88,7 +88,7 @@ A proposta é uma aplicação web leve que possa ser acessada em navegadores de 
 
 |||
 | ------------- |:-------------:|
-| **Representantes   **| Estudantes, trabalhadores e interessados |
+| **Representantes**| Estudantes, trabalhadores e interessados |
 | **Descrição** | Usuários que irão utilizar os serviços da plataforma |
 |**Tipo**| Usuário informal |
 | **Responsabilidade** | Utilizar a plataforma para adquirir conhecimento|
@@ -103,7 +103,7 @@ A proposta é uma aplicação web leve que possa ser acessada em navegadores de 
 
 |||
 | ------------- |:-------------:|
-| **Representantes   **| Usuários |
+| **Representantes**| Usuários |
 | **Descrição** | Profissionais que buscam passar conhecimento |
 |**Tipo**| Usuário avançado |
 | **Responsabilidade** | Preparar conteúdos disponíveis na aplicação e sanar dúvidas de alunos |
