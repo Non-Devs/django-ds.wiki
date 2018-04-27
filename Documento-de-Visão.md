@@ -112,14 +112,40 @@ A proposta é uma aplicação web leve que possa ser acessada em navegadores de 
 | **Comentários** | -|
 
 ### 3.7	Principais Necessidades da Parte Interessada ou do Usuário
+
+| Necessidade     | Prioridade | Interesse  |Solução atual  |Solução proposta  |
+| ------------- |:-------------:|:-----:| :-----:| :-----:| 
+| col 3 is      | right-aligned | $1600 | $1600 | $1600 |
+| col 2 is      | centered      |   $12 | $1600 | $1600 |
+| zebra stripes | are neat      |    $1 | $1600 | $1600 |
+
+
 ### 3.8	Alternativas e Concorrência
 
 # 4. Visão Geral do Produto
+
 ### 4.1	Perspectiva do Produto
+
+O PED é uma plataforma independente que fornece conteúdo para todo tipo de público. Tem a função de ensinar sem a necessidade de horários ou locais fixos, o que se resume em aulas e fórum de dúvidas online em um navegador de Internet. O sistema deve ter memória para não haver a perda do progresso do usuário após a sua desconexão. Assim, facilitará o aprendizado dos alunos.
+
+
 ### 4.2	Resumo das Capacidades
+
+| Benefício para o cliente| Recursos de Suporte|
+| ------------- |:-------------:|
+| Comunicação entre alunos e professores | Fórum de debate e dúvidas |
+| Memória do progresso do aluno | Banco de dados da aplicação (?) |
+|Fixação do conteúdo | Exercícios disponíveis  |
+
+
 ### 4.3	Suposições e Dependências
-### 4.4	Custo e Precificação
-### 4.5	Licenciamento e Instalação
+
+- Dispositivo móvel com navegador de Internet.
+- Cadastro no sistema.
+
+
+### 4.4	Custo e Precificação (?)
+### 4.5	Licenciamento e Instalação (?)
 
 # 5. Recursos do Produto
 ### 5.1 Recurso N
