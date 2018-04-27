@@ -51,9 +51,11 @@ A **PED** busca propocionar conteúdos para alunos, contribuindo para o aprendiz
 
 |||
 | ------------- |:-------------:|
-| col 3 is      | right-aligned |
-| col 2 is      | centered      |
-| zebra stripes | are neat      |
+| Para    | Estudantes, trabalhadores e interessados em aprender mais |
+| Que     | necessitam de uma plataforma de aprendizado de maneira flexível aos seus horários e locais |
+| O | PED     |
+| É uma     | Aplicação que oferece aulas em vídeos sobre assuntos diversos e fórum de dúvidas para um melhor aprendizado.|
+| Diferente de     | Outras aplicações de cursos online que não possuem fórum de debate de dúvidas.|
 
 # 3. Descrições da Parte Interessada e do Usuário
 
@@ -63,12 +65,38 @@ A **PED** busca propocionar conteúdos para alunos, contribuindo para o aprendiz
 | Nome        | Descrição    | Responsabilidade |
 | ------------- |:-------------:| :-----:|
 | Equipe     | Graduandos de Engenharia pela Universidade de Brasília e professores  | Desenvolver e manter o software, preparar aulas e tirar dúvidas dos usuários |
-| Clientes      |Estudantes e trabalhadores| Utilizar o software para aprender novos conteúdos e tirar dúvidas |
+| Clientes      |Estudantes, trabalhadores e entusiastas| Utilizar o software para aprender novos conteúdos e tirar dúvidas |
 
 
 ### 3.3	Resumo do Usuário
+
+|Nome     |Descrição | Parte Interessada  |
+| ------------- |:-------------:|:-----:|
+| Professores   | Equipe que trabalhará com a plataforma | Usuário|
+| Estudantes    | Clientes que pretendem complementar seus estudos   | Usuário|
+| Entusiastas | Interessados que procuram a plataforma para aprender novos assuntos | Usuário |
+| Trabalhadores | Pessoas sem tempo para atender a cursos presenciais | Usuário |
+| Equipe de desenvolvimento | Equipe que fará a manutenção da aplicação | Usuário |
+
 ### 3.4	Ambiente do Usuário
+
+A proposta é uma aplicação web leve que possa ser acessada em navegadores de Internet. A plataforma deve conter opeções intuitivas que não trarão dificuldades para o usuário.
+
 ### 3.5	Perfis das Partes Interessadas
+
+#### 3.5.1 Usuários
+
+|||
+| ------------- |:-------------:|
+| Representantes   | Estudantes, trabalhadores e interessados |
+| Descrição | Usuários que irão utilizar os serviços da plataforma |
+|Tipo| Usuário informal |
+| Responsabilidade | Utilizar a plataforma para adquirir conhecimento|
+| Critérios de sucesso |Aprendizado total de um assunto específico|
+| Envolvimento |Alto|
+| Comentários | -|
+
+
 ### 3.6	Perfis do Usuário
 ### 3.7	Principais Necessidades da Parte Interessada ou do Usuário
 ### 3.8	Alternativas e Concorrência
