@@ -108,10 +108,12 @@ Podemos então agregar as funções básicas das views dentro de classes, como m
 
 ## 5.2 Diagrama de Classe
 O Diagrama de Classe da ferramenta PED está disponível na Wiki do projeto que pode ser acessada por esse link:
+
 https://github.com/Non-Devs/django-ds/wiki/Diagrama-de-classe
 
 ## 5.3 MER (Modelo Entidade-Relacionamento)
 O MER da ferramenta PED está disponível na Wiki do projeto que pode ser acessada por esse link:
+
 https://github.com/Non-Devs/django-ds/wiki/MER
 
 # Referências Bibliográficas
