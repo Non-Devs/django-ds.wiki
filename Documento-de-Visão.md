@@ -156,9 +156,11 @@ Haverá um fórum de debates e dúvidas dentro da aplicação.
 
 # 6. Restrições
 
-O sistema terá uma interface intuitiva de fácil usabilidade para que todos os tipos de usuário possam navegar sem dificuldade. A aplicação será desenvolvida para navegadores de Internet de qualquer dispositivo, por isso, será necessário ter conexão de INternet. Será desenvolvida no ambiente Django com  a linguagem Python.
+O sistema terá uma interface intuitiva de fácil usabilidade para que todos os tipos de usuário possam navegar sem dificuldade. A aplicação será desenvolvida para navegadores de Internet de qualquer dispositivo, por isso, será necessário ter conexão de Internet. Será desenvolvida no ambiente Django com  a linguagem Python.
 
 # 7. Faixas de Qualidade
+
+Para maior eficiência a aplicação será exclusivamente web, assim há maior facilidade para acessar de qualquer dispositivo com conexão. 
 
 # 8. Precedência e Prioridade
 
