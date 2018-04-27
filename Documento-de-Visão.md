@@ -148,7 +148,11 @@ O PED é uma plataforma independente que fornece conteúdo para todo tipo de pú
 ### 4.5	Licenciamento e Instalação (?)
 
 # 5. Recursos do Produto
-### 5.1 Recurso N
+### 5.1 Cadastro
+Para a utlização da plataforma é necessário efetuar o login, fazendo um cadastro, no qual ficará salvo seus progressos e exercícios.
+
+### 5.2 Fórum
+Haverá um fórum de debates e dúvidas dentro da aplicação.
 
 # 6. Restrições
 
