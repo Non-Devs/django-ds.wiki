@@ -144,9 +144,6 @@ O PED é uma plataforma independente que fornece conteúdo para todo tipo de pú
 - Cadastro no sistema.
 
 
-### 4.4	Custo e Precificação (?)
-### 4.5	Licenciamento e Instalação (?)
-
 # 5. Recursos do Produto
 ### 5.1 Cadastro
 Para a utlização da plataforma é necessário efetuar o login, fazendo um cadastro, no qual ficará salvo seus progressos e exercícios.
@@ -161,12 +158,3 @@ O sistema terá uma interface intuitiva de fácil usabilidade para que todos os 
 # 7. Faixas de Qualidade
 
 Para maior eficiência a aplicação será exclusivamente web, assim há maior facilidade para acessar de qualquer dispositivo com conexão. 
-
-# 8. Precedência e Prioridade
-
-# 9. Outros Requisitos do Produto
-### 9.1	Requisitos do Sistema
-### 9.2	Requisitos de Desempenho
-### 9.3	Requisitos Ambientais
-
-# 10. Requisitos de Documentação
