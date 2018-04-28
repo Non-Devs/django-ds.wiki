@@ -115,9 +115,9 @@ A proposta é uma aplicação web leve que possa ser acessada em navegadores de 
 
 | Necessidade     | Prioridade | Interesse  |Solução atual  |Solução proposta  |
 | ------------- |:-------------:|:-----:| :-----:| :-----:| 
-| Sanar dúvidas    | Alta | Ajudar a entender o conteúdo | $1600 | $1600 |
-| Realizar exercícios | Alta     |  Melhora na fixação de conteúdos| $1600 | $1600 |
-| Login |Alta  | Ter acesso ao progresso do curso | $1600 | $1600 |
+| Sanar dúvidas    | Alta | Ajudar a entender o conteúdo |Interesse da parte do usuário de procurar| Fórum de debate de dúvidas na pópria aplicação |
+| Realizar exercícios | Alta     |  Melhora na fixação de conteúdos| Interesse do usuário de procurar |Exercícios na aplicação |
+
 
 
 ### 3.8	Alternativas e Concorrência
