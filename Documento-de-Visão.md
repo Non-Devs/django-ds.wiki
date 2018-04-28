@@ -115,12 +115,14 @@ A proposta é uma aplicação web leve que possa ser acessada em navegadores de 
 
 | Necessidade     | Prioridade | Interesse  |Solução atual  |Solução proposta  |
 | ------------- |:-------------:|:-----:| :-----:| :-----:| 
-| col 3 is      | right-aligned | $1600 | $1600 | $1600 |
-| col 2 is      | centered      |   $12 | $1600 | $1600 |
-| zebra stripes | are neat      |    $1 | $1600 | $1600 |
+| Sanar dúvidas    | Alta | Ajudar a entender o conteúdo | $1600 | $1600 |
+| Realizar exercícios | Alta     |  Melhora na fixação de conteúdos| $1600 | $1600 |
+| Login |Alta  | Ter acesso ao progresso do curso | $1600 | $1600 |
 
 
 ### 3.8	Alternativas e Concorrência
+
+Há outras aplicações web de cursos online, porém, no PED o conteúdo das aulas será feito pelos próprios usuários, o que não é observado em outros sistemas. Isto ajuda a maior participação e integração dos usuários.
 
 # 4. Visão Geral do Produto
 
