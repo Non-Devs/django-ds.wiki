@@ -1,10 +1,17 @@
+## Histórico de Revisão
+|Data|Versão|Descrição|Autor|
+|---|---|---|---|
+|22/04/2018|0.0.1|Estrutura Inicial do Documento|Victor Arnaud|
+|24/04/2018|0.0.2|Adições de tópicos e revisões|Elias Bernardo, Heron Rodrigues, Victor Arnaud|
+|16/05/2018|1.0.0|Revisão técnica e lançamento da primeira versão estável do documento|João Pedro Sconetto|
+
 ## Modelo Entidade Relacionamento (MER)
 
 O Modelo Entidade Relacionamento (também chamado Modelo ER, ou simplesmente MER), como o nome sugere, é um modelo conceitual utilizado na Engenharia de Software para descrever os objetos (entidades) envolvidos em um domínio de negócios, com suas características (atributos) e como elas se relacionam entre si (relacionamentos).
 
 Em geral, este modelo representa de forma abstrata a estrutura que possuirá o banco de dados da aplicação. Obviamente, o banco de dados poderá conter várias outras entidades, tais como chaves e tabelas intermediárias, que podem só fazer sentido no contexto de bases de dados relacionais.
 
-A partir das informações obtidas, esse modelo conceitual será utilizado para orientar o desenvolvimento propriamente dito, fornecendo informações sobre os aspectos relacionados ao domínio do projeto em questão. [[devmedia](http://www.devmedia.com.br/modelo-entidade-relacionamento-mer-e-diagrama-entidade-relacionamento-der/14332)]
+A partir das informações obtidas, esse modelo conceitual será utilizado para orientar o desenvolvimento propriamente dito, fornecendo informações sobre os aspectos relacionados ao domínio do projeto em questão. [[DEVMEDIA](http://www.devmedia.com.br/modelo-entidade-relacionamento-mer-e-diagrama-entidade-relacionamento-der/14332)]
 
 ### Entidades e Atributos
 
