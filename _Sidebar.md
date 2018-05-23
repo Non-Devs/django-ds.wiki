@@ -2,7 +2,7 @@ Non-Devs
 
 - [[Documento de Visão]]
 - [[Documento de Arquitetura]]
-- [[Diagrama de classe]]
+- [[Diagrama de Classes]]
 - [[MER]]
 - [[Sprint01]]
 - [[Sprint02]]
