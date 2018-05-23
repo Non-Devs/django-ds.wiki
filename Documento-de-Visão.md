@@ -60,8 +60,7 @@ A **PED** busca propocionar conteúdos para alunos, contribuindo para o aprendiz
 
 # 3. Descrições da Parte Interessada e do Usuário
 
-### 3.1	Demográficos de Mercado
-### 3.2	Resumo da Parte Interessada
+### 3.1	Resumo da Parte Interessada
 
 | Nome        | Descrição    | Responsabilidade |
 | ------------- |:-------------:| :-----:|
@@ -69,7 +68,7 @@ A **PED** busca propocionar conteúdos para alunos, contribuindo para o aprendiz
 | Clientes      |Estudantes, trabalhadores e entusiastas| Utilizar o software para aprender novos conteúdos e tirar dúvidas |
 
 
-### 3.3	Resumo do Usuário
+### 3.2	Resumo do Usuário
 
 |Nome     |Descrição | Parte Interessada  |
 | ------------- |:-------------:|:-----:|
@@ -79,13 +78,13 @@ A **PED** busca propocionar conteúdos para alunos, contribuindo para o aprendiz
 | Trabalhadores | Pessoas sem tempo para atender a cursos presenciais | Usuário |
 | Equipe de desenvolvimento | Equipe que fará a manutenção da aplicação | Usuário |
 
-### 3.4	Ambiente do Usuário
+### 3.3	Ambiente do Usuário
 
-A proposta é uma aplicação web leve que possa ser acessada em navegadores de Internet. A plataforma deve conter opeções intuitivas que não trarão dificuldades para o usuário.
+A proposta é uma aplicação web leve que possa ser acessada em navegadores de Internet. A plataforma deve conter opções intuitivas que não trarão dificuldades para o usuário.
 
-### 3.5	Perfis das Partes Interessadas
+### 3.4	Perfis das Partes Interessadas
 
-#### 3.5.1 Usuários
+#### 3.4.1 Usuários
 
 |||
 | ------------- |:-------------:|
@@ -98,9 +97,9 @@ A proposta é uma aplicação web leve que possa ser acessada em navegadores de 
 | **Comentários** | -|
 
 
-### 3.6	Perfis do Usuário
+### 3.5	Perfis do Usuário
 
-#### 3.6.1 Professores
+#### 3.5.1 Professores
 
 |||
 | ------------- |:-------------:|
@@ -112,7 +111,7 @@ A proposta é uma aplicação web leve que possa ser acessada em navegadores de 
 | **Envolvimento** |Alto|
 | **Comentários** | -|
 
-### 3.7	Principais Necessidades da Parte Interessada ou do Usuário
+### 3.6	Principais Necessidades da Parte Interessada ou do Usuário
 
 | Necessidade     | Prioridade | Interesse  |Solução atual  |Solução proposta  |
 | ------------- |:-------------:|:-----:| :-----:| :-----:| 
@@ -121,7 +120,7 @@ A proposta é uma aplicação web leve que possa ser acessada em navegadores de 
 
 
 
-### 3.8	Alternativas e Concorrência
+### 3.7	Alternativas e Concorrência
 
 Há outras aplicações web de cursos online, porém, no PED o conteúdo das aulas será feito pelos próprios usuários, o que não é observado em outros sistemas. Isto ajuda a maior participação e integração dos usuários.
 
