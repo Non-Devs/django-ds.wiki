@@ -18,13 +18,14 @@
 * **Pontos adicionados**: 0 pontos
 * **Pontos planejados**: 18 pontos 
 * **Pontuação total**: 18 pontos
-* **Pontos concluidos**:
+* **Pontos concluidos**: 18 pontos
 
 #### Restrospectiva:
 
 |Pontos Positivos|Pontos Negativos|Melhorias|
 |----------------|----------------|---------|
-||||
+|Algumas funcionalidades dessa sprint já começou a ser implementada na sprint passada|||
+|Finalização da documentação do software|||
 
 #### Dividas técnicas:
 
