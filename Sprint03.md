@@ -3,7 +3,7 @@
 #### Objetivo:
 
   - Sistema de usuários
-  - Incrementar documentação
+  - Aprimorar documentação
 
 #### Tamanho da Sprint:
 
@@ -17,13 +17,13 @@
 * **Pontos adicionados**: 0 pontos
 * **Pontos planejados**: 21 pontos 
 * **Pontuação total**: 21 pontos
-* **Pontos concluidos**:
+* **Pontos concluidos**: 21 pontos
 
 #### Restrospectiva:
 
 |Pontos Positivos|Pontos Negativos|Melhorias|
 |----------------|----------------|---------|
-||||
+|Todos os pontos foram concluido||Manter a constância|
 
 #### Dividas técnicas:
 
