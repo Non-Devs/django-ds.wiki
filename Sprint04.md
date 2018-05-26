@@ -13,10 +13,10 @@
 
 #### Pontuação da sprint:
 
-* **Pontos de dívida técnica**: 5 pontos
+* **Pontos de dívida técnica**: 0 pontos
 * **Pontos adicionados**: 0 pontos
 * **Pontos planejados**: 13 pontos 
-* **Pontuação total**: 18 pontos
+* **Pontuação total**: 13 pontos
 * **Pontos concluidos**:
 
 #### Restrospectiva:
