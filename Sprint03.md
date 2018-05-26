@@ -23,7 +23,7 @@
 
 |Pontos Positivos|Pontos Negativos|Melhorias|
 |----------------|----------------|---------|
-|Todos os pontos foram concluido|Ainda temos dividas técnicas do curso que será feito na sprint passada|Manter a constância|
+|Todos os pontos foram concluido||Manter a constância|
 
 #### Dividas técnicas:
 
