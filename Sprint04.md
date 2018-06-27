@@ -17,13 +17,13 @@
 * **Pontos adicionados**: 0 pontos
 * **Pontos planejados**: 13 pontos 
 * **Pontuação total**: 13 pontos
-* **Pontos concluidos**:
+* **Pontos concluidos**: 13 pontos
 
 #### Restrospectiva:
 
 |Pontos Positivos|Pontos Negativos|Melhorias|
 |----------------|----------------|---------|
-||||
+|A equipe fechou todas as funcionalidades da sprint|||
 
 #### Dividas técnicas:
 
