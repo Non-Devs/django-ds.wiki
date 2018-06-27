@@ -18,14 +18,14 @@
 * **Pontos adicionados**: 0 pontos
 * **Pontos planejados**: 10 pontos 
 * **Pontuação total**: 10 pontos
-* **Pontos concluidos**:
+* **Pontos concluidos**: 8 pontos
 
 #### Restrospectiva:
 
 |Pontos Positivos|Pontos Negativos|Melhorias|
 |----------------|----------------|---------|
-||||
+|Funcionalidades entregues|Defeito no forum de duvidas descoberto de ultima hora.||
 
 #### Dividas técnicas:
 
-N/A
+O deploy foi congelado, não será implementado na sprint
